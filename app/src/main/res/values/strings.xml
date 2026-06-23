@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CalculaTutor</string>
+
+    <string-array name="length_units">
+        <item>m (meter)</item>
+        <item>cm (centimeter)</item>
+        <item>ft (feet)</item>
+        <item>in (inches)</item>
+    </string-array>
+
+    <string-array name="temperature_units">
+        <item>°C (Celsius)</item>
+        <item>°F (Fahrenheit)</item>
+    </string-array>
+
+    <string-array name="weight_units">
+        <item>kg (kilogram)</item>
+        <item>g (gram)</item>
+        <item>mg (milligram)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="5dp">
+
+            <ImageButton
+                android:id="@+id/btn_menu"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                app:tint="#004B87"
+                android:contentDescription="Menu" />
+
+            <ImageView
+                android:id="@+id/img_header_logo"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_centerInParent="true"
+                android:scaleType="fitCenter"
+                android:src="@drawable/app_header_logo"
+                android:contentDescription="CalculaTutor Logo" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/txt_sub_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BASIC CALCULATOR"
+            android:textSize="20sp"  android:textStyle="bold"
+            android:textColor="#D9822B"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="15dp"
+            android:letterSpacing="0.04" />
+
+        <EditText
+            android:id="@+id/display_screen"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/display_rounded"
+            android:gravity="end|bottom"
+            android:importantForAutofill="no"
+            android:inputType="none" android:textIsSelectable="false" android:padding="16dp"
+            android:text=""
+            android:textColor="#000000"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageButton
+                android:id="@+id/btn_history_launcher"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_recent_history"
+                app:tint="#444444"
+                android:contentDescription="History" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_marginBottom="10dp">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_exponent" android:text="xʸ" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_ac" android:text="AC" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textStyle="bold" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_backspace" android:text="⌫" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_percentage" android:text="%" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_divide" android:text="÷" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#004B87" android:textColor="#FFFFFF" android:textSize="24sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_marginBottom="10dp">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_sqrt" android:text="√" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_7" android:text="7" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_8" android:text="8" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_9" android:text="9" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_multiply" android:text="X" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#004B87" android:textColor="#FFFFFF" android:textSize="20sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_marginBottom="10dp">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_plus_minus" android:text="+/-" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_4" android:text="4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_5" android:text="5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_6" android:text="6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_minus" android:text="-" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#004B87" android:textColor="#FFFFFF" android:textSize="26sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_marginBottom="10dp">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_open_paren" android:text="(" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_1" android:text="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_2" android:text="2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_3" android:text="3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_plus" android:text="+" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#004B87" android:textColor="#FFFFFF" android:textSize="22sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:weightSum="5">
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_close_paren" android:text=")" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#E5E5E5" android:textColor="#000000" android:textSize="16sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_0" android:text="0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_dot" android:text="." android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#B2B2B2" android:textColor="#000000" android:textStyle="bold" android:textSize="18sp" android:layout_marginEnd="6dp"/>
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn_equal" android:text="=" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_rounded" android:backgroundTint="#D9822B" android:textColor="#FFFFFF" android:textSize="24sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/solution_area"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="25dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOLUTION"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="5dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_rounded"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:id="@+id/txt_solution_display"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:textColor="#000000"
+                    android:fontFamily="monospace"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GUIDE"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="5dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:drawable/dialog_holo_dark_frame"
+                android:backgroundTint="#004B87"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/txt_guide_display"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:lineSpacingMultiplier="1.2" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
