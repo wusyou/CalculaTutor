@@ -5,7 +5,7 @@ An interactive Android mobile application designed to tutor and guide students i
 ---
 
 ## ✨ Features
-* **Dynamic PEMDAS Engine:** Correctly prioritizes operations, handling exponents ($^$) and square roots ($\sqrt{}$) with accurate precedence logic.
+* **Dynamic PEMDAS Engine:** Correctly prioritizes operations, handling exponents (^) and square roots (√) with accurate precedence logic.
 * **Step-by-Step Breakdown:** Shows the explicit layers of how a complex expression is solved, helping students learn the process, not just see the answer.
 * **Multi-Converter Tools:** Includes dedicated sub-activities for converting:
   * Length Units
